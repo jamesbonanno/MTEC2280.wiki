@@ -1,0 +1,30 @@
+# week 1 assignment
+
+# this is a large header
+
+## medium header
+
+### smaller header
+
+###### max of 6 pound signs
+
+**this is bold**
+
+_this is italics_
+
+`var x = 0;`
+
+`print x;`
+
+* arduino
+ * mega
+* potentiometer
+* servo
+
+1. mint chocolate chip
+2. chocolate chip cookie dough
+3. phish food
+
+[google](http://www.google.com)
+
+hello
