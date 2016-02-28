@@ -31,3 +31,4 @@ hello
 
 [trivia game]( MTEC2280/trivia.py )
 
+[guessing game]( MTEC2280/new2.py )
