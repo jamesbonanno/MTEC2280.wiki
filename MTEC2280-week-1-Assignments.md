@@ -32,3 +32,5 @@ hello
 [trivia game]( MTEC2280/trivia.py )
 
 [guessing game]( MTEC2280/new2.py )
+
+context for python game; a knight must go a kill a wizard before he destroys the world 
