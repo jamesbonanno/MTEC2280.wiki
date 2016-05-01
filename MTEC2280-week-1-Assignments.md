@@ -36,3 +36,5 @@ hello
 context for python game; a knight must go a kill a wizard before he destroys the world 
 
 [stoplight](https://github.com/jamesbonanno/MTEC2280/blob/master/12970281_10208134921066657_576828190_o.jpg)
+
+[concept](MTEC2280/concept)
