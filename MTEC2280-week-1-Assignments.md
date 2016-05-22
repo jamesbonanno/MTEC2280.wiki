@@ -38,3 +38,5 @@ context for python game; a knight must go a kill a wizard before he destroys the
 [stoplight](https://github.com/jamesbonanno/MTEC2280/blob/master/12970281_10208134921066657_576828190_o.jpg)
 
 [concept](https://github.com/jamesbonanno/MTEC2280/blob/master/concept)
+
+[python game 2 story](https://github.com/jamesbonanno/MTEC2280/blob/master/game2_story)
