@@ -41,4 +41,4 @@ context for python game; a knight must go a kill a wizard before he destroys the
 
 [python game 2 story](https://github.com/jamesbonanno/MTEC2280/blob/master/game2_story)
 
-[3_mode code](https://github.com/jamesbonanno/MTEC2280/blob/master/mode%20code)
+[3_mode code](https://github.com/jamesbonanno/MTEC2280/blob/master/mode%20code)![image](https://github.com/jamesbonanno/MTEC2280/blob/master/4.PNG)
