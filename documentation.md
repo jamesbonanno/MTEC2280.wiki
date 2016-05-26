@@ -9,3 +9,5 @@
 [HW assignments](https://github.com/jamesbonanno/MTEC2280/wiki/MTEC2280-Assignments)
 
 [python game documentation](https://github.com/jamesbonanno/MTEC2280/wiki/first-game-documentation)
+
+[python+arduino game documentation](https://github.com/jamesbonanno/MTEC2280/wiki/final-game-documentation)
