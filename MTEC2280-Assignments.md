@@ -54,6 +54,8 @@ assignment 4
 _______________________________________________________________________________________________________________
 assignment 5
 
+[stoplight code](https://github.com/jamesbonanno/MTEC2280/blob/master/stoplight%20code)
+
 [stoplight](https://github.com/jamesbonanno/MTEC2280/blob/master/12970281_10208134921066657_576828190_o.jpg)
 _______________________________________________________________________________________________________________
 assignment 6
