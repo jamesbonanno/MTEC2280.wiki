@@ -23,11 +23,11 @@ Something we hope to see with this type of game in the future would be a dedicat
 
 **Arduino Code:**
 
-[game code](https://github.com/jamesbonanno/MTEC2280/blob/master/arduino_game%2C%20code)
+[game code in C#](https://github.com/jamesbonanno/MTEC2280/blob/master/arduino_game%2C%20code)
 
 **Python Code:**
 
-[game code](https://github.com/jamesbonanno/MTEC2280/blob/master/py_game2%2C%20code)
+[game code in python](https://github.com/jamesbonanno/MTEC2280/blob/master/py_game2%2C%20code)
 
 **Pictures:**
 
