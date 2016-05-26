@@ -1,5 +1,5 @@
 **Summary:**
-For our final project, James and I decided to recreate our game. Initially, we made a dungeon crawling game where users would input commands and travel through levels, having to fight enemies on the way and collect items that may help or harm the player. We found that our game was completely based in Python with no physical or tangible elements in real life for the user to interact with. For our new game we have decided to take a new approach involving both arduino and python, with more emphasis on the tangible Arduino side. This game is minigame based, giving the users commands within the terminal to carry-out by completing tasks on the Arduino. Once a task is complete, a serial signal is sent to the python side of the game to allow the user to move forward through the "levels" and issue the next commands. So far, we have been able to implement 4 levels with four distinct hardware used to complete them. Once the 4th minigame is complete, the game is reset and the player may choose to restart. 
+For our final project, shawn and I decided to recreate our game. Initially, we made a dungeon crawling game where users would input commands and travel through levels, having to fight enemies on the way and collect items that may help or harm the player. We found that our game was completely based in Python with no physical or tangible elements in real life for the user to interact with. For our new game we have decided to take a new approach involving both arduino and python, with more emphasis on the tangible Arduino side. This game is minigame based, giving the users commands within the terminal to carry-out by completing tasks on the Arduino. Once a task is complete, a serial signal is sent to the python side of the game to allow the user to move forward through the "levels" and issue the next commands. So far, we have been able to implement 4 levels with four distinct hardware used to complete them. Once the 4th minigame is complete, the game is reset and the player may choose to restart. 
 
 **Types of Minigames:**
 * Light sensor manipulation
@@ -23,12 +23,11 @@ Something we hope to see with this type of game in the future would be a dedicat
 
 **Arduino Code:**
 
-https://github.com/Spicca/MTEC2280/blob/master/ArduinoMinigameCode.txt
+[game code](https://github.com/jamesbonanno/MTEC2280/blob/master/arduino_game%2C%20code)
 
 **Python Code:**
 
-https://github.com/Spicca/MTEC2280/blob/master/Minigame.txt
-
+[game code](https://github.com/jamesbonanno/MTEC2280/blob/master/py_game2%2C%20code)
 **Pictures:**
 
 https://github.com/Spicca/MTEC2280/blob/master/20160524_232330.jpg
